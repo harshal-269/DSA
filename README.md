@@ -8,11 +8,11 @@
 
 <br/>
 
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<a href="https://leetcode.com/u/harshal-269/">
+<img src="https://img.shields.io/badge/LeetCode-harshal--269-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 <a href="https://github.com/harshal-269">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-harshal--269-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <img src="https://img.shields.io/badge/Language-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
 
@@ -38,11 +38,21 @@ I primarily solve problems using **Java**, focusing on writing optimized solutio
 
 ### 🔥 My LeetCode Statistics
 
-<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira+Code&ext=heatmap" width="100%"/>
+<a href="https://leetcode.com/u/harshal-269/">
+<img src="https://leetcard.jacoblin.cool/harshal-269?theme=dark&font=Fira+Code&animation=true" width="95%" />
+</a>
 
 </div>
 
-> This dashboard displays your LeetCode problem-solving statistics and submission activity, including a heatmap. Replace `YOUR_LEETCODE_USERNAME` with your actual username.
+---
+
+## 📅 LeetCode Submission Heatmap
+
+<div align="center">
+
+<img src="https://leetcard.jacoblin.cool/harshal-269?theme=dark&font=Fira+Code&ext=heatmap" width="100%" />
+
+</div>
 
 ---
 
@@ -56,15 +66,7 @@ I primarily solve problems using **Java**, focusing on writing optimized solutio
 
 **My Goal: Solve problems consistently and build an unbreakable coding habit!**
 
-</div>
-
----
-
-## 📈 LeetCode Submission Heatmap
-
-<div align="center">
-
-<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&ext=heatmap" width="100%"/>
+*Every submission counts. Every day is an opportunity to improve.*
 
 </div>
 
@@ -157,7 +159,7 @@ Every accepted solution becomes part of my permanent coding journey!
 <img src="https://img.shields.io/badge/GitHub-Harshal%20Darandale-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://leetcode.com/">
+<a href="https://leetcode.com/u/harshal-269/">
 <img src="https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
