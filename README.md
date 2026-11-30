@@ -176,3 +176,23 @@ Every accepted solution becomes part of my permanent coding journey!
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0078D4,100:00CFFF&height=120&section=footer"/>
 
 </div>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Two Pointers
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/harshal-269/DSA/tree/master/0005-longest-palindromic-substring) |
+## String
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/harshal-269/DSA/tree/master/0005-longest-palindromic-substring) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/harshal-269/DSA/tree/master/0005-longest-palindromic-substring) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/harshal-269/DSA/tree/master/0005-longest-palindromic-substring) |
+<!---LeetCode Topics End-->
