@@ -1,10 +1,10 @@
-# ⚡ DSA | My LeetCode Journey
+# ⚡ DSA | Data Structures & Algorithms
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0078D4,100:00CFFF&height=190&section=header&text=DATA%20STRUCTURES%20%26%20ALGORITHMS&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Consistency%20%7C%20Problem%20Solving%20%7C%20Growth&descAlignY=55&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2F,45:005B96,100:00BFFF&height=190&section=header&text=MY%20LEETCODE%20JOURNEY&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Think%20%7C%20Code%20%7C%20Optimize%20%7C%20Repeat&descAlignY=58&descSize=15" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=00BFFF&center=true&vCenter=true&width=650&lines=One+Problem+at+a+Time+%F0%9F%94%A5;Mastering+Data+Structures+%26+Algorithms;Learning+Java+%F0%9F%92%BB;Consistency+Over+Motivation+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=900&color=00BFFF&center=true&vCenter=true&width=650&lines=Solving+DSA+Problems+Daily+%F0%9F%94%A5;Java+%7C+Data+Structures+%7C+Algorithms;Consistency+Over+Motivation+%F0%9F%9A%80;One+Problem+Closer+To+Mastery" />
 
 <br/>
 
@@ -14,7 +14,7 @@
 <a href="https://github.com/harshal-269">
 <img src="https://img.shields.io/badge/GitHub-harshal--269-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<img src="https://img.shields.io/badge/Language-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Primary%20Language-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
 
 </div>
 
@@ -22,16 +22,15 @@
 
 ## 👨‍💻 About Me
 
-Hi! I'm **Harshal Darandale**, an aspiring software developer passionate about problem-solving, algorithms and writing efficient code.
+Hey! I'm **Harshal Darandale**, an aspiring software developer passionate about problem-solving, algorithms, and writing optimized code.
 
-This repository represents my journey of mastering **Data Structures and Algorithms** through LeetCode.
+This repository is a collection of my LeetCode solutions and my continuous journey of mastering Data Structures and Algorithms.
 
-I primarily use Java to solve coding challenges, improve logical thinking and develop optimized solutions.
-
-- 🎯 Focus: Data Structures & Algorithms
 - ☕ Primary Language: Java
-- 💡 Practice Platform: LeetCode
-- ⚡ Approach: Consistency over motivation
+- 🧩 Platform: LeetCode
+- 🎯 Focus: DSA and Problem Solving
+- ⚡ Goal: Writing efficient and optimized solutions
+- 🚀 Approach: Consistency over motivation
 
 ---
 
@@ -41,19 +40,19 @@ I primarily use Java to solve coding challenges, improve logical thinking and de
 
 <a href="https://leetcode.com/u/harshal-269/">
 
-<img src="https://YOUR-VERCEL-APP.vercel.app/api/card?theme=tokyonight&sections=profile,solved,streak,skills,languages,heatmap&border_radius=14&top_skills=8&top_langs=5" width="100%" alt="Harshal's LeetCode Statistics"/>
+<img src="https://leetcard.jacoblin.cool/harshal-269?theme=dark&font=Fira_Code&ext=heatmap" width="100%" alt="Harshal's LeetCode Statistics and Submission Heatmap"/>
 
 </a>
 
-**🔥 Every submission brings me one step closer to mastery.**
+**🔥 Track Progress · Stay Consistent · Keep Improving**
 
 </div>
 
 ---
 
-## 🧠 Data Structures & Algorithms
+## 🧠 DSA Learning Roadmap
 
-| # | Topic | Progress |
+| # | Topic | Status |
 |:---:|---|:---:|
 | 01 | Arrays & Strings | ✅ |
 | 02 | Linked Lists | ✅ |
@@ -61,32 +60,32 @@ I primarily use Java to solve coding challenges, improve logical thinking and de
 | 04 | Stack & Queue | ✅ |
 | 05 | Sliding Window | ✅ |
 | 06 | Binary Search | ✅ |
-| 07 | Sorting | ✅ |
+| 07 | Sorting Algorithms | ✅ |
 | 08 | Bit Manipulation | ✅ |
 | 09 | Recursion | 🔄 |
 | 10 | Dynamic Programming | 🔄 |
 | 11 | Trees & Binary Trees | 📚 |
-| 12 | Graphs | 📚 |
+| 12 | Graph Algorithms | 📚 |
 | 13 | Greedy Algorithms | 📚 |
 | 14 | Backtracking | 📚 |
 
 ---
 
-## ⚙️ Automated LeetCode → GitHub Sync
+## ⚙️ Automated LeetCode → GitHub Synchronization
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/LeetCode-Automation-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-<img src="https://img.shields.io/badge/LeetHub-Auto%20Sync-0078D4?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/LeetCode-Automated%20Sync-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetHub-Chrome%20Extension-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 
 </div>
 
-I use the **LeetHub Chrome Extension** to automatically synchronize my accepted LeetCode solutions with this repository.
+I use the **LeetHub Chrome Extension** to automatically synchronize my accepted LeetCode submissions with this GitHub repository.
 
-### 🔄 Workflow
+### 🔄 How it works
 
 ```text
-       💻 Solve a LeetCode Problem
+       💻 Solve a Problem on LeetCode
                     |
                     v
              🚀 Submit Solution
@@ -104,7 +103,7 @@ I use the **LeetHub Chrome Extension** to automatically synchronize my accepted 
              📁 Solution Saved in DSA
 ```
 
-No manual Git commits are required for regular accepted submissions!
+Every accepted solution becomes part of my permanent problem-solving journey.
 
 ---
 
@@ -135,11 +134,11 @@ No manual Git commits are required for regular accepted submissions!
 <div align="center">
 
 <a href="https://github.com/harshal-269">
-<img src="https://img.shields.io/badge/GitHub-Harshal%20Darandale-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Harshal%20Darandale-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://leetcode.com/u/harshal-269/">
-<img src="https://img.shields.io/badge/LeetCode-Harshal%20Darandale-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetCode-harshal--269-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 </div>
@@ -152,6 +151,6 @@ No manual Git commits are required for regular accepted submissions!
 
 *Small progress every day leads to extraordinary results.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0078D4,100:00CFFF&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2F,45:005B96,100:00BFFF&height=120&section=footer" width="100%"/>
 
 </div>
