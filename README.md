@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0078D4,100:00CFFF&height=180&section=header&text=DATA%20STRUCTURES%20%26%20ALGORITHMS&fontSize=27&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=One%20Problem%20at%20a%20Time%20%7C%20One%20Step%20Closer%20to%20Mastery&descAlignY=55&descSize=13" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0078D4,100:00CFFF&height=190&section=header&text=DATA%20STRUCTURES%20%26%20ALGORITHMS&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Consistency%20%7C%20Problem%20Solving%20%7C%20Growth&descAlignY=55&descSize=15" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=00BFFF&center=true&vCenter=true&width=650&lines=Solving+Problems+Every+Day+%F0%9F%94%A5;Learning+Java+%26+DSA+%F0%9F%92%BB;Consistency+Over+Motivation+%F0%9F%9A%80;Building+Strong+Problem+Solving+Skills" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=00BFFF&center=true&vCenter=true&width=650&lines=One+Problem+at+a+Time+%F0%9F%94%A5;Mastering+Data+Structures+%26+Algorithms;Learning+Java+%F0%9F%92%BB;Consistency+Over+Motivation+%F0%9F%9A%80" />
 
 <br/>
 
@@ -22,36 +22,39 @@
 
 ## 👨‍💻 About Me
 
-Hi! I'm **Harshal Darandale**, an aspiring software developer passionate about problem-solving and building efficient solutions.
+Hi! I'm **Harshal Darandale**, an aspiring software developer passionate about problem-solving, algorithms and writing efficient code.
 
-This repository documents my journey of mastering **Data Structures and Algorithms** through LeetCode.
+This repository represents my journey of mastering **Data Structures and Algorithms** through LeetCode.
 
-I primarily solve problems using **Java**, focusing on writing optimized solutions and understanding the logic behind every problem.
+I primarily use Java to solve coding challenges, improve logical thinking and develop optimized solutions.
 
-🎯 My philosophy: *Consistency beats motivation. Every problem makes me better.*
+- 🎯 Focus: Data Structures & Algorithms
+- ☕ Primary Language: Java
+- 💡 Practice Platform: LeetCode
+- ⚡ Approach: Consistency over motivation
 
 ---
 
-## 🏆 My LeetCode Dashboard
+## 🏆 LeetCode Performance Dashboard
 
 <div align="center">
 
 <a href="https://leetcode.com/u/harshal-269/">
 
-<img src="https://leetcard.jacoblin.cool/harshal-269?theme=dark&font=Fira_Code&animation=true&ext=heatmap&cache=0" width="100%" />
+<img src="https://YOUR-VERCEL-APP.vercel.app/api/card?theme=tokyonight&sections=profile,solved,streak,skills,languages,heatmap&border_radius=14&top_skills=8&top_langs=5" width="100%" alt="Harshal's LeetCode Statistics"/>
 
 </a>
 
-**🔥 Track Progress • Solve Consistently • Keep Growing**
+**🔥 Every submission brings me one step closer to mastery.**
 
 </div>
 
 ---
 
-## 🧠 Topics Covered
+## 🧠 Data Structures & Algorithms
 
-| # | Topic | Status |
-|---|---|---|
+| # | Topic | Progress |
+|:---:|---|:---:|
 | 01 | Arrays & Strings | ✅ |
 | 02 | Linked Lists | ✅ |
 | 03 | Hashing | ✅ |
@@ -69,43 +72,43 @@ I primarily solve problems using **Java**, focusing on writing optimized solutio
 
 ---
 
-## ⚙️ Automated LeetCode to GitHub Sync
+## ⚙️ Automated LeetCode → GitHub Sync
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/LeetCode-Automated%20Sync-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-<img src="https://img.shields.io/badge/GitHub-Auto%20Push-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/LeetCode-Automation-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetHub-Auto%20Sync-0078D4?style=for-the-badge&logo=github&logoColor=white"/>
 
 </div>
 
-I use the **LeetHub Chrome Extension** to automatically synchronize my accepted LeetCode submissions with this repository.
+I use the **LeetHub Chrome Extension** to automatically synchronize my accepted LeetCode solutions with this repository.
 
-### How it works
+### 🔄 Workflow
 
 ```text
-       Solve Problem on LeetCode
-                  |
-                  v
-          Submit Java Solution
-                  |
-                  v
-           Accepted Verdict
-                  |
-                  v
-          LeetHub Extension
-                  |
-                  v
-          Automatic GitHub Push
-                  |
-                  v
-          Solution Saved in DSA
+       💻 Solve a LeetCode Problem
+                    |
+                    v
+             🚀 Submit Solution
+                    |
+                    v
+             ✅ Accepted Verdict
+                    |
+                    v
+             ⚙️ LeetHub Extension
+                    |
+                    v
+             📤 Automatic GitHub Push
+                    |
+                    v
+             📁 Solution Saved in DSA
 ```
 
-Every accepted solution becomes part of my permanent coding journey!
+No manual Git commits are required for regular accepted submissions!
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies & Tools
 
 <div align="center">
 
@@ -115,15 +118,15 @@ Every accepted solution becomes part of my permanent coding journey!
 
 ---
 
-## 🎯 My Coding Goals
+## 🎯 My Goals
 
-- [ ] Solve 300+ LeetCode problems.
-- [ ] Solve 500+ LeetCode problems.
-- [ ] Master Dynamic Programming.
-- [ ] Master Trees and Graphs.
-- [ ] Maintain a consistent LeetCode streak.
-- [ ] Improve time and space complexity.
-- [ ] Become interview-ready.
+- [ ] 🟢 Solve 300+ LeetCode problems.
+- [ ] 🔵 Solve 500+ LeetCode problems.
+- [ ] 🧠 Master Dynamic Programming.
+- [ ] 🌳 Master Trees and Graphs.
+- [ ] 🔥 Maintain a consistent LeetCode streak.
+- [ ] ⚡ Improve time and space complexity.
+- [ ] 💼 Become interview-ready.
 
 ---
 
@@ -136,7 +139,7 @@ Every accepted solution becomes part of my permanent coding journey!
 </a>
 
 <a href="https://leetcode.com/u/harshal-269/">
-<img src="https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetCode-Harshal%20Darandale-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 </div>
@@ -147,7 +150,7 @@ Every accepted solution becomes part of my permanent coding journey!
 
 ### 💙 KEEP CODING. KEEP GROWING.
 
-*Small progress every day leads to big results.*
+*Small progress every day leads to extraordinary results.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0078D4,100:00CFFF&height=120&section=footer"/>
 
