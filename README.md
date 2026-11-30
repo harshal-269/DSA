@@ -154,3 +154,11 @@ Every accepted solution becomes part of my permanent problem-solving journey.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2F,45:005B96,100:00BFFF&height=120&section=footer" width="100%"/>
 
 </div>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+|  |
+| ------- |
+| [0006-zigzag-conversion](https://github.com/harshal-269/DSA/tree/master/0006-zigzag-conversion) |
+<!---LeetCode Topics End-->
