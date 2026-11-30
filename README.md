@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0078D4,100:00CFFF&height=200&section=header&text=DATA%20STRUCTURES%20%26%20ALGORITHMS&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=One%20Problem%20at%20a%20Time%20%7C%20One%20Step%20Closer%20to%20Mastery&descAlignY=55&descSize=14" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0078D4,100:00CFFF&height=180&section=header&text=DATA%20STRUCTURES%20%26%20ALGORITHMS&fontSize=27&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=One%20Problem%20at%20a%20Time%20%7C%20One%20Step%20Closer%20to%20Mastery&descAlignY=55&descSize=13" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=00BFFF&center=true&vCenter=true&width=650&lines=Solving+Problems+Every+Day+%F0%9F%94%A5;Learning+Java+%26+DSA+%F0%9F%92%BB;Consistency+Over+Motivation+%F0%9F%9A%80;Building+Strong+Problem+Solving+Skills" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=00BFFF&center=true&vCenter=true&width=650&lines=Solving+Problems+Every+Day+%F0%9F%94%A5;Learning+Java+%26+DSA+%F0%9F%92%BB;Consistency+Over+Motivation+%F0%9F%9A%80;Building+Strong+Problem+Solving+Skills" />
 
 <br/>
 
@@ -32,41 +32,17 @@ I primarily solve problems using **Java**, focusing on writing optimized solutio
 
 ---
 
-## 🏆 LeetCode Dashboard
+## 🏆 My LeetCode Dashboard
 
 <div align="center">
-
-### 🔥 My LeetCode Statistics
 
 <a href="https://leetcode.com/u/harshal-269/">
-<img src="https://leetcard.jacoblin.cool/harshal-269?theme=dark&font=Fira+Code&animation=true" width="95%" />
+
+<img src="https://leetcard.jacoblin.cool/harshal-269?theme=dark&font=Fira_Code&animation=true&ext=heatmap&cache=0" width="100%" />
+
 </a>
 
-</div>
-
----
-
-## 📅 LeetCode Submission Heatmap
-
-<div align="center">
-
-<img src="https://leetcard.jacoblin.cool/harshal-269?theme=dark&font=Fira+Code&ext=heatmap" width="100%" />
-
-</div>
-
----
-
-## 🔥 LeetCode Streak & Consistency
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/DAILY%20CHALLENGE-NEVER%20STOP%20LEARNING-00BFFF?style=for-the-badge&logo=leetcode&logoColor=white"/>
-
-<br/><br/>
-
-**My Goal: Solve problems consistently and build an unbreakable coding habit!**
-
-*Every submission counts. Every day is an opportunity to improve.*
+**🔥 Track Progress • Solve Consistently • Keep Growing**
 
 </div>
 
