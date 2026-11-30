@@ -1,96 +1,116 @@
-# ⚡ DSA — My LeetCode Journey
+# ⚡ DSA | My LeetCode Journey
 
 <div align="center">
 
-![DSA](https://img.shields.io/badge/DATA%20STRUCTURES%20%26%20ALGORITHMS-0078D4?style=for-the-badge)
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:001F3F,50:0078D4,100:00CFFF&amp;height=180&amp;section=header&amp;text=DATA%20STRUCTURES%20%26%20ALGORITHMS&amp;fontSize=27&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=One%20Problem%20at%20a%20Time%20%7C%20One%20Step%20Closer%20to%20Mastery&amp;descAlignY=55&amp;descSize=13" width="100%" alt="DSA animated header"/>
 
-### One Problem at a Time. One Step Closer to Mastery.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;duration=2500&amp;pause=800&amp;color=00BFFF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Solving+Problems+Every+Day+%F0%9F%94%A5;Learning+Java+%26+DSA+%F0%9F%92%BB;Consistency+Over+Motivation+%F0%9F%9A%80;Building+Strong+Problem+Solving+Skills" alt="Animated DSA introduction"/>
 
-**Learning Java • Solving Problems • Improving Every Day**
+<br/>
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-harshal--269-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/harshal-269/)
-[![Java](https://img.shields.io/badge/Language-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
+<a href="https://leetcode.com/u/harshal-269/">
+<img src="https://img.shields.io/badge/LeetCode-harshal--269-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode profile"/>
+</a>
+
+<a href="https://github.com/harshal-269">
+<img src="https://img.shields.io/badge/GitHub-harshal--269-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile"/>
+</a>
+
+<img src="https://img.shields.io/badge/Language-Java-007396?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About This Repository
+## 👨‍💻 About Me
 
-Welcome to my **Data Structures and Algorithms** repository!
+Hi! I'm **Harshal Darandale**, an aspiring software developer passionate about problem-solving and building efficient solutions.
 
-This repository documents my problem-solving journey through LeetCode, with solutions primarily implemented in **Java**.
+This repository documents my journey of mastering **Data Structures and Algorithms** through LeetCode.
 
-My focus is on:
+I primarily solve problems using **Java**, focusing on writing optimized solutions and understanding the logic behind every problem.
 
-- Understanding problem-solving patterns.
-- Writing clean and optimized code.
-- Improving time and space complexity.
-- Strengthening DSA fundamentals.
-- Preparing for technical interviews.
+🎯 **My philosophy:** Consistency beats motivation. Every problem makes me better.
 
-> Consistency beats motivation. Every problem makes me better.
+---
+
+## 🏆 My LeetCode Dashboard
+
+<div align="center">
+
+<a href="https://leetcode.com/u/harshal-269/">
+<img src="https://leetcard.jacoblin.cool/harshal-269?theme=dark&amp;font=Fira_Code&amp;animation=true&amp;ext=heatmap&amp;cache=0" width="100%" alt="LeetCode profile dashboard"/>
+</a>
+
+**🔥 Track Progress • Solve Consistently • Keep Growing**
+
+</div>
 
 ---
 
 ## 🧠 Topics Covered
 
-| # | Topic | Progress |
+| # | Topic | Status |
 |---|---|---|
-| 01 | Arrays and Strings | ✅ Practicing |
-| 02 | Linked Lists | ✅ Practicing |
-| 03 | Hashing | ✅ Practicing |
-| 04 | Stack and Queue | ✅ Practicing |
-| 05 | Sliding Window | ✅ Practicing |
-| 06 | Binary Search | ✅ Practicing |
-| 07 | Sorting | ✅ Practicing |
-| 08 | Bit Manipulation | ✅ Practicing |
-| 09 | Recursion | 🔄 Learning |
-| 10 | Dynamic Programming | 🔄 Learning |
-| 11 | Trees and Binary Trees | 📚 Upcoming |
-| 12 | Graphs | 📚 Upcoming |
-| 13 | Greedy Algorithms | 📚 Upcoming |
-| 14 | Backtracking | 📚 Upcoming |
+| 01 | Arrays & Strings | ✅ |
+| 02 | Linked Lists | ✅ |
+| 03 | Hashing | ✅ |
+| 04 | Stack & Queue | ✅ |
+| 05 | Sliding Window | ✅ |
+| 06 | Binary Search | ✅ |
+| 07 | Sorting | ✅ |
+| 08 | Bit Manipulation | ✅ |
+| 09 | Recursion | 🔄 |
+| 10 | Dynamic Programming | 🔄 |
+| 11 | Trees & Binary Trees | 📚 |
+| 12 | Graphs | 📚 |
+| 13 | Greedy Algorithms | 📚 |
+| 14 | Backtracking | 📚 |
 
 ---
 
-## ⚙️ Automated LeetCode Synchronization
-
-I use the **LeetHub Chrome Extension** to automatically push my accepted LeetCode submissions to this GitHub repository.
-
-### My workflow
-
-```text
-     Solve a Problem on LeetCode
-                  |
-                  v
-          Submit Java Solution
-                  |
-                  v
-            Accepted Verdict
-                  |
-                  v
-           LeetHub Extension
-                  |
-                  v
-         Automatic GitHub Sync
-                  |
-                  v
-          Solution Saved Here
-```
-
-This keeps my solutions organized and helps me maintain a record of my learning journey.
-
----
-
-## 🛠️ Technologies Used
+## ⚙️ Automated LeetCode to GitHub Sync
 
 <div align="center">
 
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![LeetHub](https://img.shields.io/badge/LeetHub-Automation-FFA116?style=flat-square&logo=leetcode&logoColor=black)
+<img src="https://img.shields.io/badge/LeetCode-Automated%20Sync-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode automated sync"/>
+
+<img src="https://img.shields.io/badge/GitHub-Auto%20Push-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub auto push"/>
+
+</div>
+
+I use the **LeetHub Chrome Extension** to automatically synchronize my accepted LeetCode submissions with this repository.
+
+### How it works
+
+```text
+          Solve Problem on LeetCode
+                       |
+                       v
+               Submit Java Solution
+                       |
+                       v
+                Accepted Verdict
+                       |
+                       v
+                LeetHub Extension
+                       |
+                       v
+              Automatic GitHub Push
+                       |
+                       v
+               Solution Saved in DSA
+```
+
+Every accepted solution becomes part of my permanent coding journey!
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,git,github,vscode&amp;theme=dark" alt="Java, Git, GitHub and VS Code icons"/>
 
 </div>
 
@@ -101,8 +121,8 @@ This keeps my solutions organized and helps me maintain a record of my learning 
 - [ ] Solve 300+ LeetCode problems.
 - [ ] Solve 500+ LeetCode problems.
 - [ ] Master Dynamic Programming.
-- [ ] Strengthen Trees and Graphs.
-- [ ] Practice consistently.
+- [ ] Master Trees and Graphs.
+- [ ] Maintain a consistent LeetCode practice routine.
 - [ ] Improve time and space complexity.
 - [ ] Become interview-ready.
 
@@ -112,14 +132,20 @@ This keeps my solutions organized and helps me maintain a record of my learning 
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/harshal-269/)
+<a href="https://github.com/harshal-269">
+<img src="https://img.shields.io/badge/GitHub-Harshal%20Darandale-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile"/>
+</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshal-269)
+<a href="https://leetcode.com/u/harshal-269/">
+<img src="https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode profile"/>
+</a>
 
----
+<br/>
 
-### 💙 KEEP CODING. KEEP GROWING.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=2500&amp;pause=800&amp;color=00BFFF&amp;center=true&amp;vCenter=true&amp;width=550&amp;lines=Think+Deeper.;Code+Smarter.;Stay+Consistent.;Never+Stop+Learning." alt="Animated closing message"/>
 
-*Small progress every day leads to big results.*
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:001F3F,50:0078D4,100:00CFFF&amp;height=120&amp;section=footer" width="100%" alt="Blue animated footer"/>
 
 </div>
