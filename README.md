@@ -2,21 +2,21 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:001F3F,50:0078D4,100:00CFFF&amp;height=180&amp;section=header&amp;text=DATA%20STRUCTURES%20%26%20ALGORITHMS&amp;fontSize=27&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=One%20Problem%20at%20a%20Time%20%7C%20One%20Step%20Closer%20to%20Mastery&amp;descAlignY=55&amp;descSize=13" width="100%" alt="DSA animated header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0078D4,100:00CFFF&height=180&section=header&text=DATA%20STRUCTURES%20%26%20ALGORITHMS&fontSize=27&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=One%20Problem%20at%20a%20Time%20%7C%20One%20Step%20Closer%20to%20Mastery&descAlignY=55&descSize=13" width="100%" alt="DSA animated header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;duration=2500&amp;pause=800&amp;color=00BFFF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Solving+Problems+Every+Day+%F0%9F%94%A5;Learning+Java+%26+DSA+%F0%9F%92%BB;Consistency+Over+Motivation+%F0%9F%9A%80;Building+Strong+Problem+Solving+Skills" alt="Animated DSA introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=00BFFF&center=true&vCenter=true&width=650&lines=Solving+Problems+Every+Day+%F0%9F%94%A5;Learning+Java+%26+DSA+%F0%9F%92%BB;Consistency+Over+Motivation+%F0%9F%9A%80;Building+Strong+Problem+Solving+Skills" alt="Animated DSA introduction"/>
 
 <br/>
 
 <a href="https://leetcode.com/u/harshal-269/">
-<img src="https://img.shields.io/badge/LeetCode-harshal--269-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode profile"/>
+<img src="https://img.shields.io/badge/LeetCode-harshal--269-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile"/>
 </a>
 
 <a href="https://github.com/harshal-269">
-<img src="https://img.shields.io/badge/GitHub-harshal--269-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile"/>
+<img src="https://img.shields.io/badge/GitHub-harshal--269-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
 </a>
 
-<img src="https://img.shields.io/badge/Language-Java-007396?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/Language-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
 
 </div>
 
@@ -39,7 +39,7 @@ I primarily solve problems using **Java**, focusing on writing optimized solutio
 <div align="center">
 
 <a href="https://leetcode.com/u/harshal-269/">
-<img src="https://leetcard.jacoblin.cool/harshal-269?theme=dark&amp;font=Fira_Code&amp;animation=true&amp;ext=heatmap&amp;cache=0" width="100%" alt="LeetCode profile dashboard"/>
+<img src="https://leetcard.jacoblin.cool/harshal-269?theme=dark&font=Fira_Code&animation=true&ext=heatmap&cache=0" width="100%" alt="LeetCode profile dashboard"/>
 </a>
 
 **🔥 Track Progress • Solve Consistently • Keep Growing**
@@ -73,9 +73,9 @@ I primarily solve problems using **Java**, focusing on writing optimized solutio
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/LeetCode-Automated%20Sync-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode automated sync"/>
+<img src="https://img.shields.io/badge/LeetCode-Automated%20Sync-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode automated sync"/>
 
-<img src="https://img.shields.io/badge/GitHub-Auto%20Push-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub auto push"/>
+<img src="https://img.shields.io/badge/GitHub-Auto%20Push-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub auto push"/>
 
 </div>
 
@@ -110,7 +110,7 @@ Every accepted solution becomes part of my permanent coding journey!
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,git,github,vscode&amp;theme=dark" alt="Java, Git, GitHub and VS Code icons"/>
+<img src="https://skillicons.dev/icons?i=java,git,github,vscode&theme=dark" alt="Java, Git, GitHub and VS Code icons"/>
 
 </div>
 
@@ -133,19 +133,19 @@ Every accepted solution becomes part of my permanent coding journey!
 <div align="center">
 
 <a href="https://github.com/harshal-269">
-<img src="https://img.shields.io/badge/GitHub-Harshal%20Darandale-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile"/>
+<img src="https://img.shields.io/badge/GitHub-Harshal%20Darandale-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
 </a>
 
 <a href="https://leetcode.com/u/harshal-269/">
-<img src="https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode profile"/>
+<img src="https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile"/>
 </a>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=2500&amp;pause=800&amp;color=00BFFF&amp;center=true&amp;vCenter=true&amp;width=550&amp;lines=Think+Deeper.;Code+Smarter.;Stay+Consistent.;Never+Stop+Learning." alt="Animated closing message"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=800&color=00BFFF&center=true&vCenter=true&width=550&lines=Think+Deeper.;Code+Smarter.;Stay+Consistent.;Never+Stop+Learning." alt="Animated closing message"/>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:001F3F,50:0078D4,100:00CFFF&amp;height=120&amp;section=footer" width="100%" alt="Blue animated footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0078D4,100:00CFFF&height=120&section=footer" width="100%" alt="Blue animated footer"/>
 
 </div>
