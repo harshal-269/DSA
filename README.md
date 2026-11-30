@@ -1,69 +1,122 @@
 
+<!-- ==================== HEADER ==================== -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0078D4,100:00CFFF&height=220&section=header&text=DSA%20%7C%20LeetCode%20Journey&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Learn.%20Solve.%20Optimize.%20Repeat.&descAlignY=58&descSize=18" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0F172A,75:0369A1,100:22D3EE&height=240&section=header&text=DATA%20STRUCTURES%20%26%20ALGORITHMS&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Building%20Logic.%20Breaking%20Limits.%20Becoming%20Better.&descSize=16&descAlignY=55" alt="DSA Header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Mastering+Data+Structures+%26+Algorithms;Solving+Problems+with+Java;Consistency+Over+Motivation;One+Problem+Closer+to+Mastery" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Welcome+to+My+DSA+Journey!;Turning+Complex+Problems+into+Simple+Solutions;Mastering+Algorithms+with+Java;Discipline+%3E+Motivation;Think.+Code.+Optimize.+Repeat." alt="Typing Animation"/>
 
 <br/>
 
 <a href="https://leetcode.com/u/harshal-269/">
-  <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  <img src="https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 <a href="https://github.com/harshal-269">
-  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<img src="https://img.shields.io/badge/Java-Primary%20Language-007396?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Status-Actively%20Learning-00C853?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Java-Primary%20Language-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Focus-Problem%20Solving-22D3EE?style=flat-square"/>
+<img src="https://img.shields.io/badge/Mindset-Continuous%20Growth-10B981?style=flat-square"/>
+<img src="https://img.shields.io/badge/Journey-In%20Progress-F59E0B?style=flat-square"/>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=harshal-269-dsa&label=Repository%20Views&color=0078D4&style=flat-square" alt="Visitor counter" />
+**「 Every problem solved is a step toward excellence. 」**
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<!-- ==================== ABOUT ME ==================== -->
 
-I'm **Harshal Darandale**, an aspiring software developer passionate about Data Structures, Algorithms, and efficient problem-solving.
+## ⚡ The Developer Behind the Code
 
-This repository represents my continuous journey toward becoming a better programmer through consistent LeetCode practice.
+```java
+public class HarshalDarandale {
 
-- 💻 Primary Language: **Java**
-- 🧠 Focus: **Data Structures & Algorithms**
-- ⚡ Approach: **Understand → Implement → Optimize**
-- 🎯 Goal: **Become a skilled, interview-ready software developer**
-- 📈 Mindset: **Continuous learning and improvement**
+    String role = "Aspiring Software Developer";
+    String language = "Java";
 
-> Consistency beats motivation. Small improvements every day lead to remarkable results.
+    String[] interests = {
+        "Data Structures",
+        "Algorithms",
+        "Problem Solving",
+        "Software Development"
+    };
+
+    String currentFocus = "Mastering DSA";
+    String mindset = "Consistency over motivation";
+
+    public void journey() {
+        while (true) {
+            learn();
+            solve();
+            optimize();
+            improve();
+        }
+    }
+}
+```
+
+I'm **Harshal Darandale**, an aspiring software developer with a passion for logical thinking, efficient algorithms, and continuous learning.
+
+This repository is a reflection of my journey toward mastering **Data Structures and Algorithms**, strengthening my programming fundamentals, and developing the skills required to solve challenging real-world problems.
+
+> The goal is not just to solve more problems, but to become better at solving problems.
 
 ---
 
-## 🏆 LeetCode Performance
+<!-- ==================== LEETCODE ==================== -->
+
+## 📊 LeetCode Performance Dashboard
 
 <div align="center">
 
 <a href="https://leetcode.com/u/harshal-269/">
-  <img src="https://leetcard.jacoblin.cool/harshal-269?theme=dark&font=Fira%20Code&ext=heatmap&animation=true" width="85%" alt="LeetCode Statistics and Heatmap" />
+  <img width="95%" src="https://leetcard.jacoblin.cool/harshal-269?theme=dark&font=Fira%20Code&ext=heatmap&animation=true" alt="LeetCode Statistics"/>
 </a>
 
-<br/>
+<br/><br/>
 
-**🔥 Stay Consistent • Keep Solving • Never Stop Learning**
+<img src="https://img.shields.io/badge/Easy-Build%20Fundamentals-00B8A3?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Medium-Strengthen%20Logic-FFC01E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Hard-Push%20Limits-FF375F?style=for-the-badge"/>
+
+<br/><br/>
+
+**One Problem at a Time. One Step Closer to Mastery.**
 
 </div>
 
 ---
 
-## 🧠 DSA Learning Roadmap
+<!-- ==================== ROADMAP ==================== -->
 
-| No. | Topic | Progress |
-|:---:|:------|:--------:|
+## 🧠 DSA Mastery Roadmap
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Topics-14-0EA5E9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Completed-08-10B981?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/In%20Progress-02-F59E0B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Upcoming-04-64748B?style=for-the-badge"/>
+
+### Overall Progress
+
+![Progress](https://geps.dev/progress/57?dangerColor=0EA5E9&warningColor=0EA5E9&successColor=10B981)
+
+</div>
+
+| # | Data Structure / Algorithm | Status |
+|:---:|:---|:---:|
 | 01 | Arrays & Strings | 🟢 Completed |
 | 02 | Linked Lists | 🟢 Completed |
-| 03 | Hashing | 🟢 Completed |
-| 04 | Stack & Queue | 🟢 Completed |
+| 03 | Hashing & HashMaps | 🟢 Completed |
+| 04 | Stacks & Queues | 🟢 Completed |
 | 05 | Sliding Window | 🟢 Completed |
 | 06 | Binary Search | 🟢 Completed |
 | 07 | Sorting Algorithms | 🟢 Completed |
@@ -75,141 +128,242 @@ This repository represents my continuous journey toward becoming a better progra
 | 13 | Greedy Algorithms | ⚪ Upcoming |
 | 14 | Backtracking | ⚪ Upcoming |
 
-<div align="center">
+---
 
-### 📊 Roadmap Progress
+<!-- ==================== PATTERNS ==================== -->
 
-<img src="https://img.shields.io/badge/Completed-8%20Topics-00C853?style=for-the-badge" />
-<img src="https://img.shields.io/badge/In%20Progress-2%20Topics-FFB300?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Upcoming-4%20Topics-607D8B?style=for-the-badge" />
+## 🧩 Problem-Solving Patterns
 
-</div>
+<details>
+<summary><b>📦 Arrays, Strings & Hashing</b></summary>
+
+<br/>
+
+- Two Pointers
+- Sliding Window
+- Prefix Sum
+- Frequency Counting
+- HashMap and HashSet
+- Kadane's Algorithm
+
+</details>
+
+<details>
+<summary><b>🔗 Linked Lists, Stacks & Queues</b></summary>
+
+<br/>
+
+- Fast and Slow Pointers
+- Linked List Reversal
+- Cycle Detection
+- Monotonic Stack
+- Queue-based Traversal
+
+</details>
+
+<details>
+<summary><b>🔍 Searching & Sorting</b></summary>
+
+<br/>
+
+- Binary Search
+- Binary Search on Answer
+- Merge Sort
+- Quick Sort
+- Custom Sorting
+
+</details>
+
+<details>
+<summary><b>🌳 Trees & Graphs</b></summary>
+
+<br/>
+
+- Breadth-First Search
+- Depth-First Search
+- Tree Traversals
+- Shortest Path Algorithms
+- Topological Sorting
+- Union Find
+
+</details>
+
+<details>
+<summary><b>⚡ Advanced Algorithms</b></summary>
+
+<br/>
+
+- Dynamic Programming
+- Memoization and Tabulation
+- Backtracking
+- Greedy Algorithms
+- Bit Manipulation
+
+</details>
 
 ---
 
-## 💡 My Problem-Solving Approach
+<!-- ==================== WORKFLOW ==================== -->
 
-| Step | Description |
-|:----:|:------------|
-| 🔍 01 | Understand the problem and constraints |
-| 🧩 02 | Identify the appropriate data structure or pattern |
-| 📝 03 | Develop an initial solution |
-| ⚡ 04 | Optimize time and space complexity |
-| 🧪 05 | Test edge cases and validate the solution |
-| 🚀 06 | Submit, review, and learn |
-
----
-
-## ⚙️ Automated LeetCode to GitHub Sync
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/LeetCode-Automated%20Sync-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-<img src="https://img.shields.io/badge/GitHub-Auto%20Push-181717?style=for-the-badge&logo=github&logoColor=white" />
-
-</div>
-
-This repository uses the **LeetHub Chrome Extension** to automatically synchronize accepted LeetCode solutions with GitHub.
-
-### 🔄 Automation Workflow
+## 💡 How I Approach Every Problem
 
 ```mermaid
 flowchart TD
-    A["🧠 Select a LeetCode Problem"] --> B["💻 Implement Java Solution"]
-    B --> C["🚀 Submit Solution"]
-    C --> D{"Accepted?"}
-    D -->|No| E["🔧 Debug and Optimize"]
-    E --> B
-    D -->|Yes| F["⚙️ LeetHub Extension"]
-    F --> G["📦 Automatic GitHub Push"]
-    G --> H["✅ Solution Saved"]
+    A["Understand the Problem"] --> B["Analyze Constraints"]
+    B --> C["Identify the Pattern"]
+    C --> D["Develop a Solution"]
+    D --> E["Optimize Complexity"]
+    E --> F["Test Edge Cases"]
+    F --> G{"Solution Correct?"}
+    G -->|No| C
+    G -->|Yes| H["Review and Learn"]
 
-    style A fill:#001F3F,stroke:#00BFFF,color:#ffffff
-    style B fill:#001F3F,stroke:#00BFFF,color:#ffffff
-    style C fill:#001F3F,stroke:#00BFFF,color:#ffffff
-    style D fill:#0078D4,stroke:#00BFFF,color:#ffffff
-    style E fill:#78350F,stroke:#FFB300,color:#ffffff
-    style F fill:#001F3F,stroke:#00BFFF,color:#ffffff
-    style G fill:#001F3F,stroke:#00BFFF,color:#ffffff
-    style H fill:#064E3B,stroke:#00C853,color:#ffffff
+    style A fill:#0F172A,stroke:#22D3EE,color:#FFFFFF
+    style B fill:#0F172A,stroke:#22D3EE,color:#FFFFFF
+    style C fill:#0F172A,stroke:#22D3EE,color:#FFFFFF
+    style D fill:#0F172A,stroke:#22D3EE,color:#FFFFFF
+    style E fill:#0F172A,stroke:#22D3EE,color:#FFFFFF
+    style F fill:#0F172A,stroke:#22D3EE,color:#FFFFFF
+    style G fill:#0369A1,stroke:#22D3EE,color:#FFFFFF
+    style H fill:#064E3B,stroke:#10B981,color:#FFFFFF
 ```
-
-Every accepted solution contributes to my growing collection of DSA implementations.
-
----
-
-## 🛠️ Languages & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,git,github,vscode&theme=dark" alt="Technology Stack" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Java-Programming-007396?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-Code%20Hosting-181717?style=flat-square&logo=github" />
-<img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
+**Understand → Implement → Optimize → Learn**
 
 </div>
 
 ---
 
-## 🎯 Goals & Milestones
+<!-- ==================== COMPLEXITY ==================== -->
 
-### Problem-Solving Milestones
+## 📈 Complexity Matters
 
-- [ ] 🥉 Solve 100+ LeetCode problems
-- [ ] 🥈 Solve 200+ LeetCode problems
-- [ ] 🥇 Solve 300+ LeetCode problems
-- [ ] 💎 Solve 500+ LeetCode problems
-- [ ] 🏆 Solve 1000+ LeetCode problems
+Writing working code is important. Writing efficient code is even better.
 
-### Technical Goals
+| Complexity | Name | Performance |
+|:---:|:---|:---|
+| `O(1)` | Constant | 🟢 Excellent |
+| `O(log n)` | Logarithmic | 🟢 Excellent |
+| `O(n)` | Linear | 🟢 Good |
+| `O(n log n)` | Linearithmic | 🔵 Efficient |
+| `O(n²)` | Quadratic | 🟡 Input-dependent |
+| `O(2ⁿ)` | Exponential | 🔴 Expensive |
+| `O(n!)` | Factorial | 🔴 Very expensive |
 
-- [ ] Master Dynamic Programming
-- [ ] Master Trees and Graph Algorithms
-- [ ] Strengthen problem-solving patterns
-- [ ] Improve time and space complexity analysis
-- [ ] Maintain a sustainable coding routine
-- [ ] Become technical interview-ready
-
----
-
-## 📚 What This Repository Contains
-
-- Java solutions to LeetCode problems.
-- Implementations of important data structures.
-- Practice with different algorithmic approaches.
-- A record of continuous problem-solving progress.
-- Automatically synchronized accepted submissions.
+My focus is on understanding the trade-offs between **time complexity, space complexity, readability, and correctness**.
 
 ---
 
-## 🌐 Connect With Me
+<!-- ==================== TECH STACK ==================== -->
+
+## 🛠️ My Developer Toolkit
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,git,github,vscode&theme=dark" alt="Developer Toolkit"/>
+
+<br/><br/>
+
+| Technology | Purpose |
+|:---:|:---|
+| ☕ Java | Programming & DSA |
+| 🔶 Git | Version Control |
+| 🐙 GitHub | Code Management |
+| 💻 VS Code | Development Environment |
+| 🧩 LeetCode | Problem-Solving Practice |
+
+</div>
+
+---
+
+<!-- ==================== MILESTONES ==================== -->
+
+## 🏆 The Road to Mastery
+
+<div align="center">
+
+| Milestone | Achievement | Status |
+|:---:|:---|:---:|
+| 🥉 | 100 Problems | ⬜ |
+| 🥈 | 200 Problems | ⬜ |
+| 🥇 | 300 Problems | ⬜ |
+| 💎 | 500 Problems | ⬜ |
+| 👑 | 1000 Problems | ⬜ |
+
+</div>
+
+### 🎯 Technical Objectives
+
+- [ ] Master all fundamental data structures.
+- [ ] Develop strong algorithmic intuition.
+- [ ] Master Dynamic Programming.
+- [ ] Strengthen Trees and Graph Algorithms.
+- [ ] Recognize common problem-solving patterns.
+- [ ] Write clean, readable and efficient code.
+- [ ] Become confident in technical interviews.
+- [ ] Build a sustainable coding routine.
+
+---
+
+<!-- ==================== PHILOSOPHY ==================== -->
+
+## 🔥 My Coding Philosophy
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Discipline+Over+Motivation;Progress+Over+Perfection;Understanding+Over+Memorization;Consistency+Over+Intensity" alt="Coding Philosophy"/>
+
+</div>
+
+```text
+╔══════════════════════════════════════════════╗
+║                                              ║
+║           THE DEVELOPER MINDSET              ║
+║                                              ║
+║     Learn with curiosity.                    ║
+║     Practice with discipline.                ║
+║     Solve with patience.                     ║
+║     Improve with consistency.                ║
+║                                              ║
+╚══════════════════════════════════════════════╝
+```
+
+---
+
+<!-- ==================== CONNECT ==================== -->
+
+## 🤝 Let's Connect
 
 <div align="center">
 
 <a href="https://github.com/harshal-269">
-  <img src="https://img.shields.io/badge/GitHub-Harshal%20Darandale-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-Harshal%20Darandale-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://leetcode.com/u/harshal-269/">
-  <img src="https://img.shields.io/badge/LeetCode-harshal--269-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  <img src="https://img.shields.io/badge/LeetCode-harshal--269-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 <br/><br/>
 
-**⭐ If you find this repository helpful, consider giving it a star!**
+If you find this repository helpful, consider giving it a ⭐.
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Think+Deeper.;Code+Smarter.;Stay+Consistent.;Never+Stop+Learning." alt="Closing Animation" />
+**Thank you for visiting my coding journey!**
 
-<br/>
+</div>
 
-### ⚡ Learn. Solve. Optimize. Repeat.
+<!-- ==================== FOOTER ==================== -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0078D4,100:00CFFF&height=120&section=footer" width="100%" />
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Keep+Learning.;Keep+Building.;Keep+Growing.;The+Journey+Continues..." alt="Footer Animation"/>
+
+### `while (learning) { keepImproving(); }`
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0F172A,75:0369A1,100:22D3EE&height=140&section=footer"/>
 
 </div>
