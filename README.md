@@ -2,49 +2,31 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0078D4,100:00CFFF&height=180&section=header&text=DATA%20STRUCTURES%20%26%20ALGORITHMS&fontSize=27&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=One%20Problem%20at%20a%20Time%20%7C%20One%20Step%20Closer%20to%20Mastery&descAlignY=55&descSize=13" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:001F3F,50:0078D4,100:00CFFF&amp;height=180&amp;section=header&amp;text=DATA%20STRUCTURES%20%26%20ALGORITHMS&amp;fontSize=27&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=One%20Problem%20at%20a%20Time&amp;descAlignY=55&amp;descSize=13" width="100%" alt="DSA animated header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=00BFFF&center=true&vCenter=true&width=650&lines=Solving+Problems+Every+Day+%F0%9F%94%A5;Learning+Java+%26+DSA+%F0%9F%92%BB;Consistency+Over+Motivation+%F0%9F%9A%80;Building+Strong+Problem+Solving+Skills" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;duration=2500&amp;pause=800&amp;color=00BFFF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Solving+Problems+Every+Day;Learning+Java+%26+DSA;Consistency+Over+Motivation;Building+Strong+Problem+Solving+Skills" alt="Animated introduction"/>
 
 <br/>
 
 <a href="https://leetcode.com/u/harshal-269/">
-<img src="https://img.shields.io/badge/LeetCode-harshal--269-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  <img src="https://img.shields.io/badge/LeetCode-harshal--269-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode profile"/>
 </a>
-<a href="https://github.com/harshal-269">
-<img src="https://img.shields.io/badge/GitHub-harshal--269-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<img src="https://img.shields.io/badge/Language-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Language-Java-007396?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About This Repository
 
-Hi! I'm **Harshal Darandale**, an aspiring software developer passionate about problem-solving and building efficient solutions.
+Welcome to my **Data Structures and Algorithms** repository!
 
-This repository documents my journey of mastering **Data Structures and Algorithms** through LeetCode.
+This repository documents my problem-solving journey through LeetCode, with solutions primarily implemented in **Java**.
 
-I primarily solve problems using **Java**, focusing on writing optimized solutions and understanding the logic behind every problem.
+My focus is on understanding the logic behind every problem, exploring different approaches, and improving time and space complexity.
 
-🎯 My philosophy: *Consistency beats motivation. Every problem makes me better.*
-
----
-
-## 🏆 My LeetCode Dashboard
-
-<div align="center">
-
-<a href="https://leetcode.com/u/harshal-269/">
-
-<img src="https://leetcard.jacoblin.cool/harshal-269?theme=dark&font=Fira_Code&animation=true&ext=heatmap&cache=0" width="100%" />
-
-</a>
-
-**🔥 Track Progress • Solve Consistently • Keep Growing**
-
-</div>
+**My philosophy:** Consistency beats motivation. Every problem makes me better.
 
 ---
 
@@ -52,20 +34,20 @@ I primarily solve problems using **Java**, focusing on writing optimized solutio
 
 | # | Topic | Status |
 |---|---|---|
-| 01 | Arrays & Strings | ✅ |
-| 02 | Linked Lists | ✅ |
-| 03 | Hashing | ✅ |
-| 04 | Stack & Queue | ✅ |
-| 05 | Sliding Window | ✅ |
-| 06 | Binary Search | ✅ |
-| 07 | Sorting | ✅ |
-| 08 | Bit Manipulation | ✅ |
-| 09 | Recursion | 🔄 |
-| 10 | Dynamic Programming | 🔄 |
-| 11 | Trees & Binary Trees | 📚 |
-| 12 | Graphs | 📚 |
-| 13 | Greedy Algorithms | 📚 |
-| 14 | Backtracking | 📚 |
+| 01 | Arrays and Strings | ✅ Practicing |
+| 02 | Linked Lists | ✅ Practicing |
+| 03 | Hashing | ✅ Practicing |
+| 04 | Stack and Queue | ✅ Practicing |
+| 05 | Sliding Window | ✅ Practicing |
+| 06 | Binary Search | ✅ Practicing |
+| 07 | Sorting | ✅ Practicing |
+| 08 | Bit Manipulation | ✅ Practicing |
+| 09 | Recursion | 🔄 Learning |
+| 10 | Dynamic Programming | 🔄 Learning |
+| 11 | Trees and Binary Trees | 📚 Upcoming |
+| 12 | Graphs | 📚 Upcoming |
+| 13 | Greedy Algorithms | 📚 Upcoming |
+| 14 | Backtracking | 📚 Upcoming |
 
 ---
 
@@ -73,8 +55,7 @@ I primarily solve problems using **Java**, focusing on writing optimized solutio
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/LeetCode-Automated%20Sync-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-<img src="https://img.shields.io/badge/GitHub-Auto%20Push-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/LeetCode-Automated%20Sync-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode automated sync"/>
 
 </div>
 
@@ -84,24 +65,24 @@ I use the **LeetHub Chrome Extension** to automatically synchronize my accepted 
 
 ```text
        Solve Problem on LeetCode
-                  |
-                  v
-          Submit Java Solution
-                  |
-                  v
-           Accepted Verdict
-                  |
-                  v
-          LeetHub Extension
-                  |
-                  v
-          Automatic GitHub Push
-                  |
-                  v
-          Solution Saved in DSA
+                    |
+                    v
+           Submit Java Solution
+                    |
+                    v
+             Accepted Verdict
+                    |
+                    v
+            LeetHub Extension
+                    |
+                    v
+           Automatic GitHub Push
+                    |
+                    v
+             Solution Saved Here
 ```
 
-Every accepted solution becomes part of my permanent coding journey!
+Every accepted solution becomes part of my permanent coding journey.
 
 ---
 
@@ -109,7 +90,7 @@ Every accepted solution becomes part of my permanent coding journey!
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,git,github,vscode&amp;theme=dark" alt="Java, Git, GitHub and VS Code"/>
 
 </div>
 
@@ -120,8 +101,8 @@ Every accepted solution becomes part of my permanent coding journey!
 - [ ] Solve 300+ LeetCode problems.
 - [ ] Solve 500+ LeetCode problems.
 - [ ] Master Dynamic Programming.
-- [ ] Master Trees and Graphs.
-- [ ] Maintain a consistent LeetCode streak.
+- [ ] Strengthen Trees and Graphs.
+- [ ] Practice consistently.
 - [ ] Improve time and space complexity.
 - [ ] Become interview-ready.
 
@@ -131,12 +112,12 @@ Every accepted solution becomes part of my permanent coding journey!
 
 <div align="center">
 
-<a href="https://github.com/harshal-269">
-<img src="https://img.shields.io/badge/GitHub-Harshal%20Darandale-181717?style=for-the-badge&logo=github"/>
+<a href="https://leetcode.com/u/harshal-269/">
+  <img src="https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="Visit my LeetCode profile"/>
 </a>
 
-<a href="https://leetcode.com/u/harshal-269/">
-<img src="https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<a href="https://github.com/harshal-269">
+  <img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Visit my GitHub profile"/>
 </a>
 
 </div>
@@ -149,6 +130,6 @@ Every accepted solution becomes part of my permanent coding journey!
 
 *Small progress every day leads to big results.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0078D4,100:00CFFF&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:001F3F,50:0078D4,100:00CFFF&amp;height=120&amp;section=footer" width="100%" alt="Blue animated footer"/>
 
 </div>
