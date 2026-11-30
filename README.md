@@ -1,4 +1,4 @@
-# ⚡ DSA | Data Structures & Algorithms
+# ⚡ DSA | My LeetCode Journey
 
 <div align="center">
 
@@ -6,12 +6,11 @@
 
 ### 🚀 Learning, Practicing & Growing Every Day
 
-<a href="https://github.com/harshal-269">
-<img src="https://img.shields.io/badge/GitHub-harshal--269-181717?style=flat-square&logo=github"/>
-</a>
 <a href="https://leetcode.com/u/harshal-269/">
-<img src="https://img.shields.io/badge/LeetCode-harshal--269-FFA116?style=flat-square&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetCode-harshal--269-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
+
+<img src="https://img.shields.io/badge/Primary%20Language-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
 
 </div>
 
@@ -23,47 +22,33 @@ Welcome to my **Data Structures & Algorithms** repository!
 
 This repository contains my solutions to coding problems, primarily solved on LeetCode using Java.
 
-I use **LeetHub** to automatically synchronize my accepted LeetCode submissions with this GitHub repository.
+I use **LeetHub** to automatically synchronize my accepted LeetCode submissions with this repository.
 
 Every solution represents another step in improving my problem-solving skills, logical thinking, and coding efficiency.
 
 ### 🎯 My Goals
 
 - Maintain consistency in problem-solving.
-- Strengthen DSA fundamentals.
+- Strengthen Data Structures and Algorithms fundamentals.
 - Improve time and space complexity.
-- Learn optimized problem-solving approaches.
+- Develop optimized problem-solving approaches.
 - Prepare for technical interviews and placements.
 
 ---
 
-## 📊 GitHub Statistics
+## 🏆 LeetCode Profile
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=harshal-269&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00BFFF&icon_color=00BFFF&text_color=FFFFFF" />
+<a href="https://leetcode.com/u/harshal-269/">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshal-269&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00BFFF&text_color=FFFFFF" />
+<img src="https://img.shields.io/badge/VIEW%20MY%20LEETCODE%20PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 
-</div>
+</a>
 
----
+<br/><br/>
 
-## 🔥 GitHub Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=harshal-269&theme=tokyonight&hide_border=true&background=0D1117&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF" width="75%" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=harshal-269&bg_color=0D1117&color=00BFFF&line=00BFFF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Solve.+Learn.+Revise.+Repeat.;Every+problem+makes+me+better."/>
 
 </div>
 
@@ -87,22 +72,57 @@ Every solution represents another step in improving my problem-solving skills, l
 
 ---
 
+## 🔥 My Coding Targets
+
+<div align="center">
+
+| Milestone | Target |
+|:---|:---:|
+| First milestone | 300 Problems |
+| Second milestone | 500 Problems |
+| Long-term goal | 1,000 Problems |
+
+</div>
+
+- [ ] Solve at least 1–2 problems daily.
+- [ ] Revise previously solved problems.
+- [ ] Master Dynamic Programming.
+- [ ] Strengthen Trees and Graphs.
+- [ ] Maintain a consistent LeetCode streak.
+- [ ] Improve time and space complexity.
+
+---
+
 ## ⚙️ Automated LeetCode Sync
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/LeetHub-Automated%20GitHub%20Sync-00BFFF?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/LeetHub-Automated%20LeetCode%20Sync-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 
 </div>
 
-I use **LeetHub**, a Chrome extension that automatically pushes my accepted LeetCode submissions to GitHub.
+I use **LeetHub**, a Chrome extension that automatically synchronizes my accepted LeetCode submissions with this repository.
 
-**Workflow:**
+### How it works
 
-1. Solve a problem on LeetCode.
-2. Submit the solution.
-3. Get an Accepted verdict.
-4. LeetHub automatically pushes the solution to this repository.
+```text
+       Solve a Problem on LeetCode
+                  |
+                  v
+           Submit Java Solution
+                  |
+                  v
+            Accepted Verdict
+                  |
+                  v
+           LeetHub Extension
+                  |
+                  v
+           Automatic Sync
+                  |
+                  v
+          Solution Saved Here
+```
 
 No manual Git commits are required for regular accepted submissions!
 
@@ -112,34 +132,26 @@ No manual Git commits are required for regular accepted submissions!
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,git,github,vscode&theme=dark"/>
 
 </div>
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 My LeetCode Profile
 
 <div align="center">
-
-<a href="https://github.com/harshal-269">
-<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
 
 <a href="https://leetcode.com/u/harshal-269/">
-<img src="https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+<img src="https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
-</div>
-
----
-
-<div align="center">
+<br/><br/>
 
 ### 💙 Consistency Beats Motivation.
 
 **Keep Learning. Keep Solving. Keep Growing.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:00BFFF&height=100&section=footer" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=500&lines=One+Day+At+A+Time.;One+Problem+At+A+Time.;Never+Stop+Improving+%F0%9F%9A%80"/>
 
 </div>
