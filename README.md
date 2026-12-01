@@ -302,3 +302,27 @@ flowchart TD
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0369A1,100:22D3EE&height=130&section=footer" alt="Footer"/>
 
 </div>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/harshal-269/DSA/tree/master/0075-sort-colors) |
+## Two Pointers
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/harshal-269/DSA/tree/master/0075-sort-colors) |
+## Sorting
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/harshal-269/DSA/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/harshal-269/DSA/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/harshal-269/DSA/tree/master/0075-sort-colors) |
+<!---LeetCode Topics End-->
