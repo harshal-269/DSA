@@ -308,11 +308,13 @@ flowchart TD
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/harshal-269/DSA/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/harshal-269/DSA/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/harshal-269/DSA/tree/master/0075-sort-colors) |
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/harshal-269/DSA/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/harshal-269/DSA/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/harshal-269/DSA/tree/master/0075-sort-colors) |
 ## Sorting
@@ -328,4 +330,8 @@ flowchart TD
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/harshal-269/DSA/tree/master/0075-sort-colors) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/harshal-269/DSA/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
