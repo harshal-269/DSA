@@ -305,3 +305,19 @@ Java · Data Structures · Algorithms · Problem Solving
 <!-- ==================== FOOTER ==================== -->
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,50:8B5100,100:FFA116&height=120&section=footer" alt="Footer"/>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0018-4sum](https://github.com/harshal-269/DSA/tree/master/0018-4sum) |
+## Two Pointers
+|  |
+| ------- |
+| [0018-4sum](https://github.com/harshal-269/DSA/tree/master/0018-4sum) |
+## Sorting
+|  |
+| ------- |
+| [0018-4sum](https://github.com/harshal-269/DSA/tree/master/0018-4sum) |
+<!---LeetCode Topics End-->
