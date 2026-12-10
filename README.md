@@ -312,12 +312,26 @@ Java · Data Structures · Algorithms · Problem Solving
 |  |
 | ------- |
 | [0018-4sum](https://github.com/harshal-269/DSA/tree/master/0018-4sum) |
+| [0042-trapping-rain-water](https://github.com/harshal-269/DSA/tree/master/0042-trapping-rain-water) |
 ## Two Pointers
 |  |
 | ------- |
 | [0018-4sum](https://github.com/harshal-269/DSA/tree/master/0018-4sum) |
+| [0042-trapping-rain-water](https://github.com/harshal-269/DSA/tree/master/0042-trapping-rain-water) |
 ## Sorting
 |  |
 | ------- |
 | [0018-4sum](https://github.com/harshal-269/DSA/tree/master/0018-4sum) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/harshal-269/DSA/tree/master/0042-trapping-rain-water) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/harshal-269/DSA/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/harshal-269/DSA/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
