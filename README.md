@@ -314,6 +314,7 @@ Java · Data Structures · Algorithms · Problem Solving
 | [0018-4sum](https://github.com/harshal-269/DSA/tree/master/0018-4sum) |
 | [0042-trapping-rain-water](https://github.com/harshal-269/DSA/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/harshal-269/DSA/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/harshal-269/DSA/tree/master/0053-maximum-subarray) |
 ## Two Pointers
 |  |
 | ------- |
@@ -327,6 +328,7 @@ Java · Data Structures · Algorithms · Problem Solving
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/harshal-269/DSA/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/harshal-269/DSA/tree/master/0053-maximum-subarray) |
 ## Stack
 |  |
 | ------- |
@@ -355,4 +357,8 @@ Java · Data Structures · Algorithms · Problem Solving
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/harshal-269/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/harshal-269/DSA/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
