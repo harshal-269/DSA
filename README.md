@@ -312,6 +312,7 @@ Java · Data Structures · Algorithms · Problem Solving
 |  |
 | ------- |
 | [0018-4sum](https://github.com/harshal-269/DSA/tree/master/0018-4sum) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/harshal-269/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/harshal-269/DSA/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/harshal-269/DSA/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/harshal-269/DSA/tree/master/0053-maximum-subarray) |
@@ -366,6 +367,7 @@ Java · Data Structures · Algorithms · Problem Solving
 ## Binary Search
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/harshal-269/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0713-subarray-product-less-than-k](https://github.com/harshal-269/DSA/tree/master/0713-subarray-product-less-than-k) |
 ## Prefix Sum
 |  |
