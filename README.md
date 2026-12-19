@@ -29,6 +29,17 @@ Every problem has its own folder with the **problem statement** and my **solutio
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
 
+## 🔥 LeetCode Activity
+
+<div align="center">
+<a href="https://leetcode.com/u/harshal-269/">
+  <img src="./assets/leetcode-stats.svg" alt="LeetCode streak and submission calendar" width="100%" />
+</a>
+<sub>🔄 Updates automatically every day</sub>
+</div>
+
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
+
 ## 🗺️ Learning Roadmap
 
 <div align="center">
