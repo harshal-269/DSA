@@ -110,13 +110,3 @@ DSA/
 </div>
 
 <!---LeetCode Topics Start-->
-# LeetCode Topics
-## String
-|  |
-| ------- |
-| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/harshal-269/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
-## Sliding Window
-|  |
-| ------- |
-| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/harshal-269/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
-<!---LeetCode Topics End-->
