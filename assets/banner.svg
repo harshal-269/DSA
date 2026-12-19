@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="0.55" stop-color="#1a1206"/><stop offset="1" stop-color="#3b2300"/></linearGradient>
+<linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#FFA116"/></linearGradient>
+<radialGradient id="g1"><stop offset="0" stop-color="#FFA116" stop-opacity="0.35"/><stop offset="1" stop-color="#FFA116" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="#38bdf8" stop-opacity="0.18"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/></pattern>
+<style>
+.f1{animation:fl 6s ease-in-out infinite} .f2{animation:fl 8s ease-in-out infinite reverse} .f3{animation:fl 7s ease-in-out infinite 1s}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.cur{animation:bl 1s steps(1) infinite} @keyframes bl{50%{opacity:0}}
+</style>
+</defs>
+<rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+<circle cx="1020" cy="70" r="260" fill="url(#g1)"/><circle cx="140" cy="300" r="240" fill="url(#g2)"/>
+<g font-family="'SFMono-Regular',Consolas,'Liberation Mono','Courier New',monospace" font-size="26" font-weight="700">
+<text class="f1" x="90" y="80" fill="#FFA116" fill-opacity="0.55">O(log n)</text>
+<text class="f2" x="960" y="290" fill="#38bdf8" fill-opacity="0.5">O(n)</text>
+<text class="f3" x="1010" y="120" fill="#a78bfa" fill-opacity="0.5">{ }</text>
+<text class="f2" x="60" y="285" fill="#a78bfa" fill-opacity="0.5">[ ]</text>
+<text class="f1" x="850" y="60" fill="#FFA116" fill-opacity="0.35">&lt;/&gt;</text>
+</g>
+<g stroke="#FFA116" stroke-opacity="0.35" stroke-width="2" fill="none"><path d="M1090 190 L1050 240 M1090 190 L1130 240 M1050 240 L1030 285 M1050 240 L1070 285"/></g>
+<g fill="#FFA116" fill-opacity="0.7"><circle cx="1090" cy="190" r="9"/><circle cx="1050" cy="240" r="8"/><circle cx="1130" cy="240" r="8"/><circle cx="1030" cy="285" r="7"/><circle cx="1070" cy="285" r="7"/></g>
+<text x="600" y="138" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono','Courier New',monospace" font-size="19" fill="#FFA116" letter-spacing="6">// HARSHAL'S WORKSPACE</text>
+<text x="600" y="205" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="62" font-weight="800" fill="url(#t)">Data Structures &amp; Algorithms</text>
+<text x="600" y="252" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono','Courier New',monospace" font-size="22" fill="#e6edf3" fill-opacity="0.85">Think  •  Solve  •  Optimize</text>
+<rect class="cur" x="740" y="234" width="10" height="22" fill="#FFA116"/>
+<rect x="470" y="276" width="260" height="4" rx="2" fill="#FFA116"/>
+</svg>

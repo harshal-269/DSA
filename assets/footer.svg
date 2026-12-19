@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200"><defs><linearGradient id="fb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#3b2300"/></linearGradient><radialGradient id="fg"><stop offset="0" stop-color="#FFA116" stop-opacity="0.3"/><stop offset="1" stop-color="#FFA116" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="200" rx="18" fill="url(#fb)"/><circle cx="600" cy="200" r="260" fill="url(#fg)"/>
+<text x="600" y="85" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="800" fill="#e6edf3">Consistency over intensity.</text>
+<text x="600" y="128" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#FFA116">Understanding over memorization  •  Progress over perfection</text>
+<text x="600" y="168" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono','Courier New',monospace" font-size="15" fill="#8b949e" letter-spacing="3">KEEP SOLVING  ·  KEEP SHIPPING</text></svg>
