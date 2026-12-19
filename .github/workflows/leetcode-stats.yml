@@ -9,19 +9,36 @@ on:
     - cron: "30 18 * * *"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Remove LeetHub topic list from README
+        run: |
+          python3 - << 'PY'
+          import re
+          p = "README.md"
+          s = open(p, encoding="utf-8").read()
+          s2 = re.sub(r"(?ms)^#{1,2}\s*LeetCode Topics\b.*\Z", "", s).rstrip() + "\n"
+          if s2 != s:
+              open(p, "w", encoding="utf-8").write(s2)
+              print("Removed LeetCode Topics section")
+          PY
+
       - name: Generate stats image
         run: python3 scripts/update_stats.py
         env:
           LEETCODE_USER: harshal-269
+
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/leetcode-stats.svg
-          git diff --cached --quiet || git commit -m "Update LeetCode stats"
+          git add README.md assets/leetcode-stats.svg
+          git diff --cached --quiet || git commit -m "Update LeetCode stats and clean README"
           git push
