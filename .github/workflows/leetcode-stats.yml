@@ -1,12 +1,13 @@
 name: Update LeetCode stats
 
 on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "assets/leetcode-stats.svg"
   schedule:
     - cron: "30 18 * * *"
   workflow_dispatch:
-
-permissions:
-  contents: write
 
 jobs:
   update:
