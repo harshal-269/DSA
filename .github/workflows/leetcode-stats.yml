@@ -12,11 +12,18 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: leetcode-stats
+  cancel-in-progress: true
+
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Remove LeetHub topic list from README
         run: |
@@ -41,4 +48,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md assets/leetcode-stats.svg
           git diff --cached --quiet || git commit -m "Update LeetCode stats and clean README"
+          git pull --rebase --autostash origin main
           git push
