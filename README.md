@@ -114,6 +114,7 @@ DSA/
 ## Database
 |  |
 | ------- |
+| [0627-swap-sex-of-employees](https://github.com/harshal-269/DSA/tree/master/0627-swap-sex-of-employees) |
 | [1527-patients-with-a-condition](https://github.com/harshal-269/DSA/tree/master/1527-patients-with-a-condition) |
 <!---LeetCode Topics End--> src="./assets/banner.svg" alt="Data Structures and Algorithms" width="100%" />
 
